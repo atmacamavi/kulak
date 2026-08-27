@@ -1,0 +1,12 @@
+[Unit]
+Description=kulak — push-to-talk voice input for the kiosk agent
+After=network.target pipewire.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/kulak/kulak.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

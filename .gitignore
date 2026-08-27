@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.log.1
+kulak_dbg_*.wav
+models/
+stt_keys.txt
+*.env

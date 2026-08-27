@@ -1,0 +1,12 @@
+[Unit]
+Description=ptt_keys — kernel-level push-to-talk key watcher (evdev)
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/kulak/ptt_keys.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
